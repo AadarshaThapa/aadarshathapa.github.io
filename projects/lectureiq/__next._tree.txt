@@ -1,0 +1,7 @@
+:HL["/_next/static/css/09201e573627dc1d.css","style"]
+:HL["/_next/static/css/1919094f027e3d08.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"lectureiq","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"(inside)","h":262208,"c":"$Q2"}]]
+0:{"b":"SF8BMBH260qLn2sn5pfQG","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
