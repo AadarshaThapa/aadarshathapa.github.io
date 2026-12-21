@@ -1,7 +1,7 @@
-:HL["/_next/static/css/2aa2f033e770f881.css","style"]
-:HL["/_next/static/css/0ae89ab2509b0cc1.css","style"]
+:HL["/_next/static/css/7457167a2238526e.css","style"]
+:HL["/_next/static/css/2f08a2ef0a2338d9.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"a-chart-that-keeps-its-place","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"blogs","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(inside)","h":262208,"c":"$Q2"}]]
-0:{"b":"eB34Hl8k9-UoRMo9xgFNw","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"OoxAsntWLfcSHSIxd6Arm","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
