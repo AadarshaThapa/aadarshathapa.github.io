@@ -1,7 +1,7 @@
-:HL["/_next/static/css/09201e573627dc1d.css","style"]
-:HL["/_next/static/css/1919094f027e3d08.css","style"]
+:HL["/_next/static/css/2aa2f033e770f881.css","style"]
+:HL["/_next/static/css/0ae89ab2509b0cc1.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"reading-a-class-poll","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"blogs","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(inside)","h":262208,"c":"$Q2"}]]
-0:{"b":"SF8BMBH260qLn2sn5pfQG","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"eB34Hl8k9-UoRMo9xgFNw","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
