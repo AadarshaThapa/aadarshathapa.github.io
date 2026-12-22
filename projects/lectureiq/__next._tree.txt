@@ -1,8 +1,8 @@
-:HL["/_next/static/css/7457167a2238526e.css","style"]
-:HL["/_next/static/css/2f08a2ef0a2338d9.css","style"]
-:HL["/_next/static/css/8fd1220e2c7a3be7.css","style"]
+:HL["/_next/static/css/9d41612fe0b9fddb.css","style"]
+:HL["/_next/static/css/0167309943d5982e.css","style"]
+:HL["/_next/static/css/b98408b2d3216d70.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"lectureiq","s":["protein-structures"]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(inside)","h":262208,"c":"$Q2"}]]
-0:{"b":"OoxAsntWLfcSHSIxd6Arm","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"jCItcXDSAxpm08NSl6NM0","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
