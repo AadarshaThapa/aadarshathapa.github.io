@@ -1,8 +1,8 @@
-:HL["/_next/static/css/9d41612fe0b9fddb.css","style"]
-:HL["/_next/static/css/0167309943d5982e.css","style"]
+:HL["/_next/static/css/9b21bedae892efaa.css","style"]
+:HL["/_next/static/css/d7d1b49fe4529da8.css","style"]
 :HL["/_next/static/css/b98408b2d3216d70.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"dynamic-forms","s":["protein-structures"]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(inside)","h":262208,"c":"$Q2"}]]
-0:{"b":"7x4FueICo2xjU5Kf1NTVO","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"vSkxCH22p2ZiZewM0KDRc","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
